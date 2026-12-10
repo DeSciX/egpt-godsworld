@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gods World — Meet Maxi, robotic AI with true imagination</title>
 <meta name="description" content="Maxi builds a scene, changes it, runs it forward, watches what happens and learns from what it watched. Talk to Maxi and watch its imagination.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
 <style>
 :root{
   --bg:#0b0f14; --bg2:#10161e; --panel:#151d27; --line:#233040; --line2:#2f3f52;
@@ -322,7 +322,7 @@ footer .legal{max-width:80ch;font-size:13px}
 </script>
 <!-- IMPORT-MAP:END -->
 </head>
-<body data-frontpage-app="egpt-godsworld" data-frontpage-template="ee3fdb4" data-frontpage-build="f125daa">
+<body data-frontpage-app="egpt-godsworld" data-frontpage-template="c065869" data-frontpage-build="d0b8251">
 
 <nav class="nav"><div class="wrap">
   <a class="brand" href="#top"><b>Gods World</b><span>Maxi's Lab</span></a>
@@ -330,6 +330,32 @@ footer .legal{max-width:80ch;font-size:13px}
     <a href="#maxi">Maxi</a><a href="#gapi">Not a world model</a><a href="#proof">Proof</a><a href="#earn">Earn</a><a href="#opencore">Open core</a><a href="app.html" class="mono" style="color:var(--cyan)">Open Maxi's Lab →</a>
   </div>
 </div></nav>
+
+<section class="sec" id="videos"><div class="wrap">
+  <style>
+  #videos { padding-block: 40px; border-top: 0; }
+  #videos .hmedia { max-width: 860px; margin: 0 auto; }
+  .hmedia { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #070a0e; min-width: 0; }
+  .hmedia .vcap { padding: 0.4rem 0.8rem; }
+  .hmedia .vcap.vstill { min-height: calc(2.75rem + 0.8rem); }
+  .vtabs { display: flex; overflow-x: auto; border-top: 1px solid var(--line); background: rgba(11,15,20,.85); }
+  .vtabs .vtab { flex: 1 0 auto; min-height: 2.75rem; padding: 0 0.9rem; border: 0; border-top: 2px solid transparent; border-radius: 0; background: transparent; color: var(--mute); font: 0.75rem var(--mono); letter-spacing: 0.06em; white-space: nowrap; cursor: pointer; }
+  .vtabs .vtab[aria-selected="true"] { border-top-color: var(--cyan); color: var(--ink); }
+  .vframe { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #000; border-radius: 8px; } .vframe iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .vplay { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; cursor: pointer; } .vplay img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .vplay:focus-visible { outline: 3px solid var(--cyan); outline-offset: -3px; }
+  .vcard { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 0.6rem; padding: 0 30% 0 7%; text-align: left; color: var(--ink); background: linear-gradient(rgba(92,203,232,.06) 1px, transparent 1px) 0 0 / 32px 32px, linear-gradient(90deg, rgba(92,203,232,.06) 1px, transparent 1px) 0 0 / 32px 32px, #0b1424; }
+  .vcardye { font: 0.75rem var(--mono); letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); } .vcardtitle { font: 500 clamp(1.3rem, 3.2vw, 2.1rem)/1.12 var(--serif); }
+  .vbtn { position: absolute; left: 50%; top: 50%; width: clamp(3rem, 13%, 4.75rem); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%; background: rgba(10, 16, 23, 0.8); border: 2px solid #fff; }
+  .vbtn::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-35%, -50%); border-style: solid; border-width: 0.8rem 0 0.8rem 1.25rem; border-color: transparent transparent transparent #fff; }
+  .vplay:hover .vbtn { background: var(--cyan); border-color: var(--cyan); }
+  .vcard + .vbtn { left: 85%; }
+  .vcap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.25rem 1rem; } .vcap p { margin: 0; } .vcap .vye { font: 0.7rem var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--mute); } .vcap .vtitle { font-weight: 600; } .vcap a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--cyan); }
+  #videos .badline { padding: 1rem; color: #ff8f8f; }
+  </style>
+  <div class="hmedia" id="gwVideoMedia" data-videos></div>
+</div></section>
+
 
 <header class="hero" id="top">
   <div class="hero-art"><img src="images/hero.jpg" alt="Maxi's imagination: a three-dimensional double-slit experiment, the detector wall painting its own interference pattern hit by hit"></div>
@@ -394,17 +420,18 @@ footer .legal{max-width:80ch;font-size:13px}
     <h2>Impossible things, running.</h2>
     <p class="lede">Each scene opens live in the engine. Click one and watch it compute in your own tab.</p>
   </div>
-  <div class="grid">
-    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author" target="_blank" rel="noopener"><img src="images/dse.jpg" alt="Three-dimensional double slit: two red slabs, two blue slit tunnels, a detector wall painting an interference heatmap"><span class="cap"><b>Double slit</b><span>Two slits, one particle at a time. Feynman's “only mystery,” with no amplitudes to add.</span><i>Open live ↗</i></span></a>
-    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author" target="_blank" rel="noopener"><img src="images/sun.jpg" alt="A sun: a sphere emitter with god-rays and glow emerging from particle density"><span class="cap"><b>A sun</b><span>Put light in the scene and let light do what light does. No Standard Model; god-rays from particle density.</span><i>Open live ↗</i></span></a>
-    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author" target="_blank" rel="noopener"><img src="images/mirror.jpg" alt="Infinite mirror: a ring of ten coloured mirrors with a beam of particles walking the loop"><span class="cap"><b>Infinite mirror</b><span>Ten mirrors in a ring. Light walks the loop. No Fresnel equations.</span><i>Open live ↗</i></span></a>
-    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&walkthrough=r4-self-interference" target="_blank" rel="noopener"><img src="images/pool.jpg" alt="A pool: concentric rings of particles from a single source"><span class="cap"><b>A pool</b><span>One source. Rings. Interference as the geometry of random walks, not a wave.</span><i>Open live ↗</i></span></a>
-    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&walkthrough=blackbody" target="_blank" rel="noopener"><img src="images/blackbody.jpg" alt="Blackbody: particles in a cavity with the intensity-frequency histogram beside it"><span class="cap"><b>Blackbody</b><span>Particles in a box. The Planck curve appears; no quanta assumed.</span><i>Open live ↗</i></span></a>
-    <a class="tile dark" href="https://egpt-frqtl.descix.net/?preset=author&walkthrough=circuit-sat" target="_blank" rel="noopener"><span class="cap"><b>Circuit SAT</b><span>A half-adder settles on its own answer. No search algorithm runs.</span><i>Open live ↗</i></span></a>
-    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&walkthrough=big-bang" target="_blank" rel="noopener"><img src="images/bigbang.jpg" alt="Big Bang: a red cluster of bound structures and filaments forming from a uniform field"><span class="cap"><b>Big Bang</b><span>A uniform field. Filaments and voids form. No gravity law, no constant.</span><i>Open live ↗</i></span></a>
-    <a class="tile dark" href="https://egpt-frqtl.descix.net/?preset=author&walkthrough=atomic-model" target="_blank" rel="noopener"><span class="cap"><b>Atomic model</b><span>Particles bind and stay bound. Stable orbits without quantum numbers.</span><i>Open live ↗</i></span></a>
-    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=ide" target="_blank" rel="noopener"><img src="images/collide.jpg" alt="3D Collisions Lab: coloured cubes colliding in perspective"><span class="cap"><b>3D Collisions Lab</b><span>Balls in a box. Contact, momentum, settling. The same engine that makes light makes mechanics; no second physics.</span><i>Open in FAT ↗</i></span></a>
+  <div class="grid" data-exhibits>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=cl1d-mirror-route&amp;mode=3d" target="_blank" rel="noopener"><img src="images/scene-rung-cl1d-mirror-route-3d.png" alt="Ten brightly coloured mirror blocks in a ring, seen face-on, one cyan block on the right standing inside the ring out of its place; a thick, glowing band of gold, red, pink and green light swirls around a dark centre holding faint purple and green eddies, and green and pink rays reach out between the mirrors into the dark."><span class="cap"><b>Infinite mirror</b><span>Ten mirrors in a ring. Light walks the loop. No Fresnel equations.</span><i>Open live ↗</i></span></a>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=dse-tunnel-rebuild&amp;mode=3d" target="_blank" rel="noopener"><img src="images/scene-rung-dse-tunnel-rebuild-3d.png" alt="Three red blocks with blue slit walls between them, seen at a tilt from behind the source; a fan of yellow rays spreads from a point at lower left into the slits, and beyond them, at upper right, a heat-map plate of blue and green squares shows light and dark bands with a red hot spot at its centre."><span class="cap"><b>Double slit</b><span>Two slits, one particle at a time. Feynman's “only mystery,” with no amplitudes to add.</span><i>Open live ↗</i></span></a>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=r8-sun" target="_blank" rel="noopener"><img src="images/scene-rung-r8-sun.png" alt="A white-hot sun with a golden halo and fine rays fanning out in every direction across a dim, grainy space."><span class="cap"><b>A sun</b><span>Put light in the scene and let light do what light does. No Standard Model; god-rays from particle density.</span><i>Open live ↗</i></span></a>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=r5-fountain-pool" target="_blank" rel="noopener"><img src="images/scene-rung-r5-fountain-pool.png" alt="A dark teal surface scattered with white glints like light on water, with a faint ring around a dark dot at its centre." loading="lazy" decoding="async"><span class="cap"><b>A pool</b><span>One source. Rings. Interference as the geometry of random walks, not a wave.</span><i>Open live ↗</i></span></a>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=blackbody" target="_blank" rel="noopener"><img src="images/scene-rung-blackbody.png" alt="A grey box packed with glowing red blobs and tiny yellow dots, with dots and a few red blobs streaming out of an opening on its right side." loading="lazy" decoding="async"><span class="cap"><b>Blackbody</b><span>Particles in a box. The Planck curve appears; no quanta assumed.</span><i>Open live ↗</i></span></a>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=circuit-sat" target="_blank" rel="noopener"><img src="images/scene-rung-circuit-sat.png" alt="A circuit of blue bars on black; two lit input lines on the left feed two gates, the top output line carries a long stream of orange beads to the right, and the bottom output holds only a short, stalled cluster." loading="lazy" decoding="async"><span class="cap"><b>Circuit SAT</b><span>A half-adder settles on its own answer. No search algorithm runs.</span><i>Open live ↗</i></span></a>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=big-bang" target="_blank" rel="noopener"><img src="images/scene-rung-big-bang.png" alt="A ragged red cloud of overlapping glowing discs laced with fine gold specks, clumped and broken at its edges, on black." loading="lazy" decoding="async"><span class="cap"><b>Big Bang</b><span>A uniform field. Filaments and voids form. No gravity law, no constant.</span><i>Open live ↗</i></span></a>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=atomic-model" target="_blank" rel="noopener"><img src="images/scene-rung-atomic-model.png" alt="A large dark-red disc with a brighter red core; at the core's left edge a small violet ball sits in a tight cluster of pale beads, and one lone pale bead lies further out at lower right." loading="lazy" decoding="async"><span class="cap"><b>Atomic model</b><span>Particles bind and stay bound. Stable orbits without quantum numbers.</span><i>Open live ↗</i></span></a>
+    <a class="tile" href="https://egpt-frqtl.descix.net/?preset=author&amp;walkthrough=collision-matrix-3d" target="_blank" rel="noopener"><img src="images/scene-rung-collision-matrix-3d.png" alt="Pairs of shiny balls, red, orange, yellow, green and violet, meeting in mid-air against black." loading="lazy" decoding="async"><span class="cap"><b>3D Collisions Lab</b><span>Balls in a box. Contact, momentum, settling. The same engine that makes light makes mechanics; no second physics.</span><i>Open live ↗</i></span></a>
   </div>
+  <p class="grid-note" data-showcase-throughline></p>
   <p class="grid-note">Nothing here is a recording. Each scene is computed in your tab by an engine that doesn't know any physics equations, and it either shows up or it doesn't. The same engine runs on an iPhone with the network off, simulating the double slit in 3D.</p>
 </div></section>
 
@@ -555,7 +582,106 @@ footer .legal{max-width:80ch;font-size:13px}
   <p class="legal">Maxi and FRQTL are trademarks of Courant Group, LLC. EGPT is a community project on DeSciX.</p>
 </div></footer>
 
+<script type="application/json" id="frontpage-videos">{"choose":"Choose a video","list":[{"key":"frqtl-quantum-ai","label":"QUANTUM COMPUTING AI","title":"FRQTL Quantum Computing AI","poster":"images/video-frqtl-quantum-ai.jpg","video":{"eyebrow":"Watch · 6 min","title":"FRQTL Quantum Computing AI","play":"Play the video: FRQTL Quantum Computing AI","frame":"FRQTL Quantum Computing AI (video)","embed":"https://www.youtube-nocookie.com/embed/4Lc_wR0dLFQ?autoplay=1&rel=0","watch":{"text":"Watch on YouTube ↗","href":"https://youtu.be/4Lc_wR0dLFQ"}}}]}</script>
 <script src="DeSciXAppSDK.js"></script>
+<script>
+// Copied from the FRQTL site's video carousel; not yet shared.
+// THE carousel: the spec's videos (egpt-godsworld.json "videos", on the page as the JSON data script #frontpage-videos)
+// in their order, the first shown first, each behind its poster (an entry's "poster", an images/ file of this site) or,
+// without one, its drawn card (the video's eyebrow and title), and a play button; the embed frame is loaded only when
+// the visitor plays it, never before. With two or more videos it shows a tab per video and moves to the next every
+// CAROUSEL_MS while the tab is in sight, stopping for good when the visitor picks a tab or plays a video; with one it
+// shows no tabs and never moves. Drawn into #gwVideoMedia (egpt-godsworld/videos.html); a fault shows in its place.
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const reason = (e) => String((e && ((e.code ? e.code + ': ' : '') + (e.message || ''))) || e || 'no reason given').slice(0, 300);
+  const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  function field(o, shape, key) { if (o === null || typeof o !== 'object' || !(key in o)) throw new Error(`a ${shape} without ${key}`); return o[key]; }
+  const OUT = /^https:\/\/[a-z0-9.-]+(\/[^\s"'<>]*)?$/i;
+  function linkHtml(x) {
+    const words = field(x, 'copy_link', 'text');
+    const href = field(x, 'copy_link', 'href');
+    if (typeof href !== 'string' || !OUT.test(href)) throw new Error(`a link out to ${href}, which is not an https address`);
+    return `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(words)}</a>`;
+  }
+  let data = null;
+  function videos() {
+    if (data) return data;
+    const at = $('frontpage-videos');
+    if (!at) throw new Error('this page carries no videos (the #frontpage-videos data script, from egpt-godsworld.json "videos")');
+    return (data = JSON.parse(at.textContent));
+  }
+  const list = () => { const l = field(videos(), 'videos', 'list'); if (!Array.isArray(l) || !l.length) throw new Error('the videos list is empty'); return l; };
+  // one of the videos by its key: { item, video, poster }. An item whose `video` is null is a still: its drawn card and
+  // nothing to play; a still that names a poster is an error (the poster is a video's face)
+  function siteVideo(key) {
+    const item = list().find((x) => x.key === key);
+    if (!item) throw new Error(`a video ${key}, which the list does not hold`);
+    const video = field(item, 'video_card', 'video');
+    const poster = 'poster' in item ? item.poster : null;
+    if (poster !== null && typeof poster !== 'string') throw new Error(`the video ${key} names a poster that is not an image path`);
+    if (video === null && poster !== null) throw new Error(`the still ${key} names a poster, which only a video has`);
+    return { item, video, poster };
+  }
+  // a still's face: the card (its label and title) in the video's frame, no play button, no link out
+  const stillHtml = (item, id) => `<div class="vframe" id="${id}" data-still="${esc(field(item, 'video_card', 'key'))}"><span class="vcard"><span class="vcardye">${esc(field(item, 'video_card', 'label'))}</span><span class="vcardtitle">${esc(field(item, 'video_card', 'title'))}</span></span></div>`
+    + `<div class="vcap vstill"><div><p class="vye">${esc(field(item, 'video_card', 'label'))}</p><p class="vtitle">${esc(field(item, 'video_card', 'title'))}</p></div></div>`;
+  const FRAME = /^https:\/\/[a-z0-9.-]+\/embed\/[\w-]+(\?[\w=&-]*)?$/;
+  function videoFrame(vid) {
+    const src = field(vid, 'site_video', 'embed');
+    if (typeof src !== 'string' || !FRAME.test(src)) throw new Error(`a video frame at ${src}, which is not an https embed address`);
+    return { src, title: field(vid, 'site_video', 'frame'), allow: 'autoplay; fullscreen; picture-in-picture' };
+  }
+  function playVideo(vid, id) {
+    const box = $(id);
+    try {
+      const a = videoFrame(vid), fr = document.createElement('iframe');
+      fr.title = a.title; fr.allow = a.allow; fr.allowFullscreen = true; fr.referrerPolicy = 'strict-origin-when-cross-origin'; fr.src = a.src;
+      box.replaceChildren(fr); fr.focus();
+    } catch (e) { box.innerHTML = '<p class="badline">The video could not be opened (' + esc(reason(e)) + ').</p>'; }
+  }
+  // `poster` is the video's still on this site, or null: a drawn card with the video's title stands in its place behind
+  // the same play button (nothing is loaded from the video's host before a play)
+  function videoHtml(vid, poster, id) {
+    const face = poster === null
+      ? `<span class="vcard"><span class="vcardye">${esc(field(vid, 'site_video', 'eyebrow'))}</span><span class="vcardtitle">${esc(field(vid, 'site_video', 'title'))}</span></span>`
+      : `<img alt="" src="${esc(poster)}">`;
+    videoFrame(vid);
+    return `<div class="vframe" id="${id}"><button type="button" class="vplay" id="${id}Play" aria-label="${esc(field(vid, 'site_video', 'play'))}">${face}<span class="vbtn" aria-hidden="true"></span></button></div>`
+      + `<div class="vcap"><div><p class="vye">${esc(field(vid, 'site_video', 'eyebrow'))}</p><p class="vtitle">${esc(field(vid, 'site_video', 'title'))}</p></div>${linkHtml(field(vid, 'site_video', 'watch'))}</div>`;
+  }
+
+  const CAROUSEL_MS = 9000;
+  const ID = 'gwVideo';
+  let videoAt = 0, videoPicked = false, carousel = null;
+  function carouselHtml(id) {
+    const l = list();
+    const sv = siteVideo(field(l[videoAt] || l[0], 'video_card', 'key'));
+    const tabs = l.length < 2 ? '' : '<div class="vtabs" role="tablist" aria-label="' + esc(field(videos(), 'videos', 'choose')) + '">' + l.map((x, i) => `<button type="button" role="tab" class="vtab" data-video="${i}" aria-selected="${i === videoAt}">${esc(field(x, 'video_card', 'label'))}</button>`).join('') + '</div>';
+    return `<div class="hmedia" id="${id}Media"><div class="hvideo" data-video-key="${esc(sv.item.key)}">${sv.video === null ? stillHtml(sv.item, id) : videoHtml(sv.video, sv.poster, id)}</div>${tabs}</div>`;
+  }
+  // the carousel drawn again in its place (the first draw, a pick, the next turn); a fault shows in its place
+  function drawCarousel(id) {
+    const at = $(id + 'Media'); if (!at) return;
+    try { at.outerHTML = carouselHtml(id); } catch (e) { at.innerHTML = '<p class="badline">The videos could not be drawn (' + esc(reason(e)) + ').</p>'; return; }
+    wireCarousel(id);
+  }
+  // its tabs and its play button, and the one timer (none for a list of one: there is nothing to turn to)
+  function wireCarousel(id) {
+    const box = $(id + 'Media');
+    for (const b of box.querySelectorAll('[data-video]')) b.onclick = () => { videoPicked = true; videoAt = Number(b.dataset.video); drawCarousel(id); };
+    const p = $(id + 'Play'); if (p) p.onclick = () => { videoPicked = true; playVideo(siteVideo(box.querySelector('[data-video-key]').dataset.videoKey).video, id); };
+    if (!carousel && !videoPicked && list().length > 1) carousel = setInterval(() => {
+      if (videoPicked) { clearInterval(carousel); return; }
+      if (document.hidden) return;
+      try { videoAt = (videoAt + 1) % list().length; } catch (e) { clearInterval(carousel); console.warn('The carousel stopped: ' + reason(e)); return; }
+      drawCarousel(id);
+    }, CAROUSEL_MS);
+  }
+  drawCarousel(ID);
+})();
+
+</script>
 <script type="module" src="./app-assets/maxi-host-view.js?v=2d90dc258ca751e1"></script>
 </body>
 </html>
